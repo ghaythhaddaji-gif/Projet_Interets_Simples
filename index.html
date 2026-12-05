@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intérêts Simples</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+    <div class="logo">💰 Épargne+</div>
+    <p>Comprendre et calculer les intérêts simples</p>
+</header>
+    <nav class="menu">
+    <a href="#accueil">Accueil</a>
+    <a href="#introduction">Introduction</a>
+    <a href="#application">Application</a>
+    <a href="#calculateur">Calculateur</a>
+
+    <h1 id="accueil">Calcul des intérêts simples</h1>
+
+    <section class="introduction" id="introduction">
+    <h2>Introduction</h2>
+
+    <p>
+        L'intérêt simple est un intérêt calculé uniquement sur le capital initial.
+        Il ne change pas pendant toute la durée du placement.
+    </p>
+
+    <h3>Formule de calcul</h3>
+
+    <p class="formule">
+        I = (C × r × t) / 100
+    </p>
+
+    <p>
+        C : Capital initial <br>
+        r : Taux d'intérêt annuel <br>
+        t : Durée en années
+    </p>
+
+    <p>
+        Le montant final est calculé par :
+    </p>
+
+    <p class="formule">
+        M = C + I
+    </p>
+</section>
+<section class="application" id="application">
+    <h2>Application au compte d'épargne</h2>
+
+    <p>
+        Un compte d'épargne permet à une personne de déposer son argent
+        dans une banque et de gagner des intérêts.
+    </p>
+
+    <p>
+        Avec les intérêts simples, les intérêts sont calculés uniquement
+        sur le capital initial. Le montant des intérêts reste constant
+        chaque année si le taux ne change pas.
+    </p>
+
+    <h3>Exemple pratique</h3>
+
+    <p>
+        Un client dépose 1000 DT dans un compte d'épargne avec un taux
+        annuel de 5% pendant 3 ans.
+    </p>
+
+    <p class="formule">
+        I = (1000 × 5 × 3) / 100 = 150 DT
+    </p>
+
+    <p class="formule">
+        M = 1000 + 150 = 1150 DT
+    </p>
+</section>
+    <div class="container" id="calculateur">
+        <label>Capital initial (DT)</label>
+        <input type="number" id="capital" placeholder="Entrez le capital">
+
+        <label>Taux d'intérêt annuel (%)</label>
+        <input type="number" id="taux" placeholder="Entrez le taux">
+
+        <label>Durée (années)</label>
+        <input type="number" id="duree" placeholder="Entrez la durée">
+
+        <button onclick="calculer()">Calculer</button>
+        <button type="button" onclick="reinitialiser()" class="reset">
+              Réinitialiser
+        </button>
+
+        <div id="resultat"></div>
+        <div id="tableau"></div>
+        <canvas id="graphique" width="600" height="300"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+
+<footer class="footer">
+    <p>Projet : Intérêts simples et compte d'épargne</p>
+    <p>Réalisé dans le cadre d'un projet éducatif</p>
+</footer>
+</body>
+</nav>
+</html>
